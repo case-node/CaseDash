@@ -1,10 +1,4 @@
-
----
-
-## 3. CaseDash (`README.md`)
-
-```markdown
-# CASE DASH
+CASE DASH
 
 A compact, live Windows system monitor built with Python, Tkinter, and `psutil`. Tracks real-time hardware usage and terminates stubborn multi-process apps with one click.
 
