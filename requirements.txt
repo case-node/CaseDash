@@ -1,0 +1,2 @@
+# Required for CASE DASH live telemetry & CASE DOCK running-status detection
+psutil>=5.9.0
